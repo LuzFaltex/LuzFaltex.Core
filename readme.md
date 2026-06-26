@@ -1,3 +1,7 @@
+# Repo Closed
+LuzFaltex is moving to Codeberg. We are working to refresh our repository. The source code will remain archived here.
+New repo: https://codeberg.org/LuzFaltex/LuzFaltex.Core
+
 # LuzFaltex.Core
 
 This repo contains a set of core libraries used throughout LuzFaltex projects, made available on NuGet.org. Each of the projects represents its own package, and each project has its own readme describing its specifics.
